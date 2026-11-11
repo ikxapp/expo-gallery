@@ -87,6 +87,17 @@ src/components/kit.tsx       Page、Section、Info、Button、PermissionGate
 
 新增示例：用 `npx expo install` 安装模块，在 `src/demos/` 里写组件，加到 `src/demos/index.ts` 的 `groups`，如果模块带配置插件，再加进 `app.json`。
 
+## 相关仓库
+
+- [**KXBuild**](https://github.com/kxbuild/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
+- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery)：15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData
+- [UIKit Gallery（Objective-C）](https://github.com/kxbuild/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
+- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
+- [React Native Gallery](https://github.com/kxbuild/react-native-gallery)：16 个 React Native 内置组件与 API 示例
+- [Godot Gallery](https://github.com/kxbuild/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
+- [Unity Gallery](https://github.com/kxbuild/unity-gallery)：10 个 Unity 6 示例，导出为 iOS 工程
+- [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
+
 ## 许可证
 
 Apache 2.0，见 [LICENSE](LICENSE)；沿用自 Expo 应用模板的代码保留其 MIT 声明，见 [NOTICE](NOTICE)。Expo 是 650 Industries, Inc. 的商标。
