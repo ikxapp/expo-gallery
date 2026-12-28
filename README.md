@@ -6,7 +6,7 @@
 
 22 demos of Expo SDK modules in one Expo Router app: images, SF Symbols, blur, gradients, Liquid Glass, haptics, device info, battery, sensors, camera and QR scanning, image picker, speech, location, SQLite, files, Keychain, crypto and more.<br/>
 Each screen uses one module the way an app would, with its permission prompts, events and native views.<br/>
-Builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/kxbuild/kxbuild).
+Builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
 
 <img src="docs/screenshots/home.png" width="280" alt="Expo Gallery on iPhone" />
 
@@ -45,10 +45,10 @@ Navigation is Expo Router with native tabs and a native stack (large titles, sea
 
 ## Run it on an iPhone
 
-You need Node.js, KXBuild installed ([install guide](https://github.com/kxbuild/kxbuild#-install)) and [signing](https://github.com/kxbuild/kxbuild#-signing) set up.
+You need Node.js, KXBuild installed ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
 
 ```shell
-git clone https://github.com/kxbuild/expo-gallery.git
+git clone https://github.com/ikxapp/expo-gallery.git
 cd expo-gallery
 npm install
 
@@ -89,14 +89,14 @@ To add a demo, `npx expo install` the module, write a component in `src/demos/`,
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/kxbuild/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
-- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
-- [UIKit Gallery (Objective-C)](https://github.com/kxbuild/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
-- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
-- [React Native Gallery](https://github.com/kxbuild/react-native-gallery): 16 demos of React Native's built-in components and APIs
-- [Godot Gallery](https://github.com/kxbuild/godot-gallery): 10 Godot 4 demos exported to iOS
-- [Unity Gallery](https://github.com/kxbuild/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
+- [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
+- [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
+- [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
+- [Godot Gallery](https://github.com/ikxapp/godot-gallery): 10 Godot 4 demos exported to iOS
+- [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
+- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
 
 ## License
 

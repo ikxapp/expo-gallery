@@ -255,7 +255,7 @@ export function WebBrowserDemo() {
           onPress={async () => {
             const f = new File(Paths.cache, 'expo-gallery.txt');
             if (!f.exists) f.create();
-            f.write('Expo Gallery — Expo SDK modules on iPhone\nhttps://github.com/kxbuild/expo-gallery\n');
+            f.write('Expo Gallery — Expo SDK modules on iPhone\nhttps://github.com/ikxapp/expo-gallery\n');
             if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(f.uri, { mimeType: 'text/plain', UTI: 'public.plain-text' });
           }}
         />

@@ -28,7 +28,7 @@ export default function AboutScreen() {
         </Section>
         <Section title="Links">
           <Row>
-            <Button title="Source code" kind="filled" onPress={() => WebBrowser.openBrowserAsync('https://github.com/kxbuild/expo-gallery')} />
+            <Button title="Source code" kind="filled" onPress={() => WebBrowser.openBrowserAsync('https://github.com/ikxapp/expo-gallery')} />
             <Button title="Expo SDK docs" onPress={() => WebBrowser.openBrowserAsync('https://docs.expo.dev/versions/latest/')} />
           </Row>
         </Section>
