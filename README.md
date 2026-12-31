@@ -6,7 +6,7 @@
 
 22 demos of Expo SDK modules in one Expo Router app: images, SF Symbols, blur, gradients, Liquid Glass, haptics, device info, battery, sensors, camera and QR scanning, image picker, speech, location, SQLite, files, Keychain, crypto and more.<br/>
 Each screen uses one module the way an app would, with its permission prompts, events and native views.<br/>
-Builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
+Builds and runs on iPhone from Windows, Linux or macOS with [KXApp](https://github.com/ikxapp/kxapp).
 
 <img src="docs/screenshots/home.png" width="280" alt="Expo Gallery on iPhone" />
 
@@ -45,7 +45,7 @@ Navigation is Expo Router with native tabs and a native stack (large titles, sea
 
 ## Run it on an iPhone
 
-You need Node.js, KXBuild installed ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
+You need Node.js, KXApp installed ([install guide](https://github.com/ikxapp/kxapp#-install)) and [signing](https://github.com/ikxapp/kxapp#-signing) set up.
 
 ```shell
 git clone https://github.com/ikxapp/expo-gallery.git
@@ -53,24 +53,24 @@ cd expo-gallery
 npm install
 
 # First build only: generate the iOS project (expo prebuild) and install its pods
-kxbuild doctor .
+kxapp doctor .
 cd ios
 pod install
 cd ..
 
 # Build Release (JavaScript bundled into the app), install on the USB-connected iPhone and launch it
-kxbuild run ios/ExpoGallery.xcworkspace -s ExpoGallery -c Release
+kxapp run ios/ExpoGallery.xcworkspace -s ExpoGallery -c Release
 ```
 
-The `ios/` folder is generated from `app.json` and is not checked in. After changing `app.json` or adding a module with native code, run `kxbuild doctor .` and `pod install` again.
+The `ios/` folder is generated from `app.json` and is not checked in. After changing `app.json` or adding a module with native code, run `kxapp doctor .` and `pod install` again.
 
-The bundle identifier is `com.kxbuild.expogallery`. If your provisioning profile does not cover it, change `ios.bundleIdentifier` in `app.json` before the first `kxbuild doctor .`.
+The bundle identifier is `com.kxapp.expogallery`. If your provisioning profile does not cover it, change `ios.bundleIdentifier` in `app.json` before the first `kxapp doctor .`.
 
 To open one demo right away, pass its id as a launch argument, for example `--args "-demo camera"`. The ids are in [src/demos/index.ts](src/demos/index.ts).
 
 ### Fast Refresh in VS Code
 
-Install the KXBuild extension, open this folder, pick the iPhone in the KXBuild view and press F5. The Debug build loads JavaScript from the Expo dev server over the USB cable; save a file and the change appears on the phone right away.
+Install the KXApp extension, open this folder, pick the iPhone in the KXApp view and press F5. The Debug build loads JavaScript from the Expo dev server over the USB cable; save a file and the change appears on the phone right away.
 
 ## Project layout
 
@@ -89,14 +89,14 @@ To add a demo, `npx expo install` the module, write a component in `src/demos/`,
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [**KXApp**](https://github.com/ikxapp/kxapp): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
 - [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
 - [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
 - [Godot Gallery](https://github.com/ikxapp/godot-gallery): 10 Godot 4 demos exported to iOS
 - [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [KXApp App Templates](https://github.com/ikxapp/kxapp-app-templates): Project and target templates for `kxapp project create` and `add-target`
 
 ## License
 

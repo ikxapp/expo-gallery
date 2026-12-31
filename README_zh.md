@@ -6,7 +6,7 @@
 
 一个 Expo Router 应用里集中展示 22 个 Expo SDK 模块：图片、SF Symbols、毛玻璃、渐变、Liquid Glass、触感反馈、设备信息、电池、传感器、相机与扫码、相册选图、语音朗读、定位、SQLite、文件、钥匙串、加密等。<br/>
 每个页面都按实际应用的方式使用一个模块，包括权限申请、事件和原生视图。<br/>
-在 Windows、Linux、macOS 上用 [KXBuild](https://github.com/ikxapp/kxbuild) 即可编译并安装到 iPhone 上运行。
+在 Windows、Linux、macOS 上用 [KXApp](https://github.com/ikxapp/kxapp) 即可编译并安装到 iPhone 上运行。
 
 <img src="docs/screenshots/home.png" width="280" alt="Expo Gallery 运行在 iPhone 上" />
 
@@ -45,7 +45,7 @@
 
 ## 在 iPhone 上运行
 
-准备：已安装 Node.js 和 KXBuild（[安装说明](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)。
+准备：已安装 Node.js 和 KXApp（[安装说明](https://github.com/ikxapp/kxapp/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxapp/blob/main/README_zh.md)。
 
 ```shell
 git clone https://github.com/ikxapp/expo-gallery.git
@@ -53,24 +53,24 @@ cd expo-gallery
 npm install
 
 # 仅首次编译需要：生成 iOS 工程（expo prebuild）并安装 Pods
-kxbuild doctor .
+kxapp doctor .
 cd ios
 pod install
 cd ..
 
 # 编译 Release（JavaScript 打包进应用），安装到 USB 连接的 iPhone 并启动
-kxbuild run ios/ExpoGallery.xcworkspace -s ExpoGallery -c Release
+kxapp run ios/ExpoGallery.xcworkspace -s ExpoGallery -c Release
 ```
 
-`ios/` 目录由 `app.json` 生成，不纳入版本库。修改 `app.json` 或新增带原生代码的模块后，重新运行 `kxbuild doctor .` 和 `pod install`。
+`ios/` 目录由 `app.json` 生成，不纳入版本库。修改 `app.json` 或新增带原生代码的模块后，重新运行 `kxapp doctor .` 和 `pod install`。
 
-Bundle ID 是 `com.kxbuild.expogallery`。如果你的描述文件不包含它，在第一次运行 `kxbuild doctor .` 之前修改 `app.json` 里的 `ios.bundleIdentifier`。
+Bundle ID 是 `com.kxapp.expogallery`。如果你的描述文件不包含它，在第一次运行 `kxapp doctor .` 之前修改 `app.json` 里的 `ios.bundleIdentifier`。
 
 想启动后直接打开某个示例，把它的 id 作为启动参数传入，例如 `--args "-demo camera"`。全部 id 见 [src/demos/index.ts](src/demos/index.ts)。
 
 ### 在 VS Code 里使用 Fast Refresh
 
-安装 KXBuild 扩展，打开本目录，在 KXBuild 视图里选中 iPhone 后按 F5。Debug 版通过 USB 线从 Expo 开发服务器加载 JavaScript，保存文件后改动立即出现在手机上。
+安装 KXApp 扩展，打开本目录，在 KXApp 视图里选中 iPhone 后按 F5。Debug 版通过 USB 线从 Expo 开发服务器加载 JavaScript，保存文件后改动立即出现在手机上。
 
 ## 目录结构
 
@@ -89,14 +89,14 @@ src/components/kit.tsx       Page、Section、Info、Button、PermissionGate
 
 ## 相关仓库
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
+- [**KXApp**](https://github.com/ikxapp/kxapp)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
 - [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery)：15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData
 - [UIKit Gallery（Objective-C）](https://github.com/ikxapp/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery)：16 个 React Native 内置组件与 API 示例
 - [Godot Gallery](https://github.com/ikxapp/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
 - [Unity Gallery](https://github.com/ikxapp/unity-gallery)：10 个 Unity 6 示例，导出为 iOS 工程
-- [KXBuild 应用模板](https://github.com/ikxapp/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
+- [KXApp 应用模板](https://github.com/ikxapp/kxapp-app-templates)：`kxapp project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
 
 ## 许可证
 

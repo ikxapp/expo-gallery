@@ -11,7 +11,7 @@ export default function ModulesScreen() {
   const router = useRouter();
   const [query, setQuery] = useState('');
 
-  // Launch with `-demo <id>` (e.g. kxbuild run … --args "-demo camera") to open a demo directly.
+  // Launch with `-demo <id>` (e.g. kxapp run … --args "-demo camera") to open a demo directly.
   useEffect(() => {
     const id = Platform.OS === 'ios' ? Settings.get('demo') : undefined;
     if (typeof id === 'string' && allDemos.some(d => d.id === id)) router.push({ pathname: '/[id]', params: { id } });
